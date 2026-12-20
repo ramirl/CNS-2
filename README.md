@@ -10,8 +10,7 @@ To connect computers in multiple networks using Open Shortest Path First Routing
 <img width="915" height="225" alt="image" src="https://github.com/user-attachments/assets/b75a6823-da74-4045-aa52-2308cbed1819" />
 
 # NETWORK DIAGRAM
-
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/c9feda4e-7dbc-40c9-9cc0-623a75667d5a" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/73a4fc41-8061-4286-a17b-1843a04546a3" />
 
 
 # PROCEDURE
@@ -26,7 +25,8 @@ STEP 10: Verify the connectivity between PC Terminals in different networks usin
 STEP 11: Check the routing table in Delhi router and Chennai router using show ip route command
 
 # OUTPUT
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/e8686cf8-bfed-4743-884d-211cea7e14ab" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/0f7d64cc-dd5f-4402-a70f-2a7a957c556c" />
+
 
 # RESULT
 Thus the computers in multiple networks using Open Shortest Path First Routing Protocol is connected and the connectivity between the computers is verified.
@@ -137,7 +137,8 @@ You can also check connectivity between the PCs on different networks to ensure 
 •	Similarly, you can ping between other PCs (e.g., from PC2 to PC5) to verify network connective
  
 # OUTPUT
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/3423abad-0cc9-4c7b-944b-1ef849e3bd7c" />
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/49187623-d2ea-4a81-baab-fa818650426d" />
+
 
 
 # RESULT:
